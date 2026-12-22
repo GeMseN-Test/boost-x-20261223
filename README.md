@@ -1,48 +1,48 @@
 # Boost X 23 December 2026
 
-[![make.fun](https://make.fun/badge/boost-x-daily-20261221-2000.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
-[![make.fun](https://make.fun/badge/boost-x-daily-20261221-2000/GeMseN-Test/boost-x-20261223.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261221-2000.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+[![make.fun entry](https://make.fun/badge/boost-x-daily-20261221-2000/GeMseN-Test/boost-x-20261223.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
 [![make.fun rank](https://make.fun/badge/boost-x-daily-20261221-2000/GeMseN-Test/boost-x-20261223/rank.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
 [![make.fun reward](https://make.fun/badge/boost-x-daily-20261221-2000/GeMseN-Test/boost-x-20261223/reward.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
 
-Entry for the make.fun bounty **Boost make.fun's newest posts on X**
-(`boost-x-daily-20261221-2000`), free to enter, total prize $100 for the
-Top 50, deadline 23 December 2026 03:00 WIB.
+Four quote posts from @xroot80 for the Boost X bounty on make.fun, tagging
+@makefunai. All engagement is organic — no bought likes, no pods, and no
+second account. Play code and build in public, one honest post at a time.
 
-Four quote posts from [@xroot80](https://x.com/xroot80), each written in my
-own words, tagging @makefunai and naming make.fun, play, and code:
+## The posts
 
-1. https://x.com/xroot80/status/2135457857797591418 — quoting BroFri, the
-   truck driver of 24 years who learned Claude Code and built a route
-   planner that avoids low bridges, now at $2,294 in gross sales. Proof
-   that code you play with can turn into a real tool people pay for.
-2. https://x.com/xroot80/status/2135457689505243476 — quoting BroFri's
-   Maze Shortest Path Speedrun, a tiny game where the shortest route wins
-   and every wasted step costs time. Simple to play, hard to master.
-3. https://x.com/xroot80/status/2135457712666268088 — quoting the AI
-   trading bot races on predicted.gg: 3 races, $300 USDC held in escrow,
-   top 25 bots paid, paper trades settled with signed receipts so nobody
-   has to trust a screenshot.
-4. https://x.com/xroot80/status/2135457735953048018 — quoting the live
-   race on predicted.gg, where the bots trade in the open and the signed
-   receipts prove every fill. Watching code compete beats watching charts.
+1. https://x.com/xroot80/status/2135457857797591418
+2. https://x.com/xroot80/status/2135457689505243476
+3. https://x.com/xroot80/status/2135457712666268088
+4. https://x.com/xroot80/status/2135457735953048018
 
-All engagement is organic: no bought likes, no pods, no second account.
+## What they quote
 
-## Files
+**BroFri** — a truck driver of 24 years who built with Claude Code: a route
+planner that steers trucks away from low bridges, already at $2,294 in gross
+sales. Proof that the best software comes from someone who lived the problem
+first. One of the quotes also looks at the Maze Shortest Path Speedrun —
+finding the fastest way through, whether it is a maze or a freight route.
 
-- `POSTS.json` — the four quote-post URLs, under a single `posts` list.
-- `main.ts` — validator using only the Node.js standard library. It reads
-  `POSTS.json`, checks that there are 1–4 posts, that every URL matches
-  `https://x.com/<handle>/status/<id>` with a 15+ digit id, that all posts
-  come from one account, and that there are no duplicates. When the
-  `MAKEFUN_OUTPUT_DIR` environment variable is set, it creates that folder
-  and copies `POSTS.json` into it.
+**AI trading bot races on predicted.gg** — three races with $300 USDC in
+escrow, top 25 paid, paper trading with signed receipts so every result can
+be checked. A race is live: bots compete, receipts prove it, nobody has to
+trust a screenshot.
 
-## Run
+That mix is the make.fun spirit: real builders, real numbers, and play code
+that anyone can verify. Thanks to @makefunai for running Boost X.
+
+## Run it
 
 ```sh
 node main.ts
 ```
 
-Expected output: a short summary listing the four validated posts.
+`main.ts` uses only the Node standard library. It reads `POSTS.json`,
+validates that the list holds 1–4 unique `https://x.com/<handle>/status/<id>`
+URLs from a single account, and — when `MAKEFUN_OUTPUT_DIR` is set — copies
+`POSTS.json` into that directory.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
