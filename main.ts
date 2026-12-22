@@ -43,7 +43,8 @@ if (outputDir !== undefined && outputDir !== "") {
   copyFileSync(source, join(outputDir, "POSTS.json"));
   console.log(`POSTS.json copied to ${outputDir}`);
 }
-console.log(`${posts.length} quote post(s) by @${account}, round closes 23 Dec 2026 03:00 WIB`);
+console.log(`ready: ${posts.length} quote post(s) by @${account}`);
+console.log("round closes 23 Dec 2026 at 03:00 WIB; posts and likes stay public");
 for (const id of seen) {
   console.log(`https://x.com/${account}/status/${id}`);
 }
